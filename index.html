@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f5c'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial,sans-serif' font-weight='bold' font-size='22' fill='white'%3EKMS%3C/text%3E%3C/svg%3E">
+<title>KMS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <button class="logo" data-page="home" aria-label="KMS home">KMS</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <button data-page="complex">Complex</button>
+      <button data-page="sports">Sports</button>
+      <button data-page="vegetables">Vegetables</button>
+      <button data-page="realty">Realty</button>
+      <button data-page="contact">Contact</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HOME ================= -->
+<div class="page active" id="page-home">
+  <section class="hero">
+    <div class="wrap grid">
+      <div class="reveal in">
+        <span class="eyebrow">Bangalore</span>
+        <h1>Spaces for business and for home.</h1>
+        <p class="lede">KMS runs commercial complexes, a sports region, a produce trade, and real estate across Bangalore.</p>
+        <div class="actions">
+          <button class="btn" data-page="realty">Explore Realty</button>
+          <button class="btn ghost" data-page="complex">See Complexes</button>
+        </div>
+        <div class="stats">
+          <div><b>4</b><span>Complexes</span></div>
+          <div><b>1</b><span>Sports region</span></div>
+          <div><b>4</b><span>Divisions</span></div>
+        </div>
+      </div>
+      <svg class="house" viewBox="0 0 420 340" fill="none" aria-hidden="true">
+        <ellipse cx="210" cy="320" rx="180" ry="12" fill="#e4e7ec"/>
+        <rect x="88" y="150" width="244" height="160" rx="6" fill="#fff" stroke="#15171c" stroke-width="3"/>
+        <path d="M60 160 L210 50 L360 160 Z" fill="#1f6f5c"/>
+        <path d="M60 160 L210 50 L360 160" stroke="#15171c" stroke-width="3" stroke-linejoin="round"/>
+        <rect x="186" y="220" width="54" height="90" rx="4" fill="#15171c"/>
+        <circle cx="232" cy="266" r="3" fill="#e0b262"/>
+        <rect x="116" y="194" width="46" height="42" rx="4" fill="#e7f3ef" stroke="#15171c" stroke-width="2.5"/>
+        <rect x="258" y="194" width="46" height="42" rx="4" fill="#e7f3ef" stroke="#15171c" stroke-width="2.5"/>
+        <path d="M139 194v42M116 215h46M281 194v42M258 215h46" stroke="#15171c" stroke-width="2"/>
+        <rect x="290" y="92" width="26" height="54" fill="#15171c"/>
+        <circle cx="210" cy="128" r="13" fill="#e0b262"/>
+        <path d="M30 300 q18 -24 36 0 q18 -24 36 0" stroke="#1f6f5c" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M354 300 q18 -24 36 0 q18 -24 36 0" stroke="#1f6f5c" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">What we run</span>
+        <h2>Four divisions, one group.</h2>
+        <p>Choose a division to see its locations, listings and what's coming next.</p>
+      </div>
+      <div class="cards">
+        <button class="card reveal" data-page="complex">
+          <div class="ico" style="background:var(--accent-soft);color:var(--accent)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h2M14 8h2M8 12h2M14 12h2M10 21v-4h4v4"/></svg></div>
+          <div class="num">01</div><h3>KMS Complex</h3><p>Four commercial complexes with lease-ready shop and office units.</p><div class="more" style="color:var(--accent)">View →</div>
+        </button>
+        <button class="card reveal" data-page="sports">
+          <div class="ico" style="background:var(--blue-soft);color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18"/></svg></div>
+          <div class="num">02</div><h3>KMS Sports</h3><p>A sports region for training, play, tournaments and events.</p><div class="more" style="color:var(--blue)">View →</div>
+        </button>
+        <button class="card reveal" data-page="vegetables">
+          <div class="ico" style="background:var(--amber-soft);color:var(--amber)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21c-4 0-7-3-7-7 0-4 3-8 7-11 4 3 7 7 7 11 0 4-3 7-7 7z"/><path d="M12 10v8"/></svg></div>
+          <div class="num">03</div><h3>KMS Vegetables</h3><p>A fresh produce trading arm. Launching soon.</p><div class="more" style="color:var(--amber)">View →</div>
+        </button>
+        <button class="card reveal" data-page="realty">
+          <div class="ico" style="background:var(--plum-soft);color:var(--plum)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H10v6H4a1 1 0 0 1-1-1z"/></svg></div>
+          <div class="num">04</div><h3>KMS Realty</h3><p>Buy and sell plots and flats — commercial and residential.</p><div class="more" style="color:var(--plum)">View →</div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="eyebrow">Get in touch</span>
+        <h2>Let's find your space.</h2>
+        <p>Tell us what you're looking for and our team will follow up.</p>
+        <ul class="points">
+          <li>Lease-ready shop and office units</li>
+          <li>Plots and flats for homeowners and investors</li>
+          <li>Sports slots and events</li>
+        </ul>
+      </div>
+      <div class="enquiry reveal" data-form>
+        <h3>Send an enquiry</h3>
+        <p>We usually respond within one working day.</p>
+        <div class="row2">
+          <div class="field"><label>Name</label><input placeholder="Your name" autocomplete="name"></div>
+          <div class="field"><label>Phone / email</label><input placeholder="+91 …" autocomplete="tel"></div>
+        </div>
+        <div class="field"><label>I'm interested in</label>
+          <select><option>KMS Complex — leasing</option><option>KMS Sports</option><option>KMS Vegetables</option><option>KMS Realty — buy</option><option>KMS Realty — sell</option></select>
+        </div>
+        <div class="field"><label>Message</label><textarea placeholder="Tell us a little more"></textarea></div>
+        <button class="btn block" data-submit>Send enquiry</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= COMPLEX ================= -->
+<div class="page" id="page-complex">
+  <div class="wrap crumb"><button data-page="home">Home</button> / Complex</div>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="tag" style="background:var(--accent-soft);color:var(--accent)">KMS Complex</span>
+      <h1>Ready-to-trade spaces across Bangalore.</h1>
+      <p>Four commercial complexes with shop and office units for independent businesses, with shared maintenance, security and footfall-driven locations.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="filter" role="group" aria-label="Filter units">
+        <button class="active">All</button><button>Units available</button><button>Fully leased</button>
+      </div>
+      <div class="list">
+        <div class="item"><span class="tag" style="background:var(--accent-soft);color:var(--accent)">Units available</span><strong>KMS Complex 1</strong><span class="meta">Bangalore · Retail &amp; office</span></div>
+        <div class="item"><span class="tag" style="background:var(--accent-soft);color:var(--accent)">Units available</span><strong>KMS Complex 2</strong><span class="meta">Bangalore · Shop units</span></div>
+        <div class="item"><span class="tag" style="background:#eef0f3;color:#64707f">Fully leased</span><strong>KMS Complex 3</strong><span class="meta">Bangalore · Join the waitlist</span></div>
+        <div class="item"><span class="tag" style="background:var(--accent-soft);color:var(--accent)">Units available</span><strong>KMS Complex 4</strong><span class="meta">Bangalore · Main road</span></div>
+      </div>
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="wrap split">
+      <div class="panel-art" style="background:var(--accent-soft)">
+        <svg viewBox="0 0 300 240" fill="none"><rect x="30" y="80" width="80" height="150" rx="6" fill="#1f6f5c"/><rect x="115" y="40" width="90" height="190" rx="6" fill="#2f9a7e"/><rect x="210" y="110" width="60" height="120" rx="6" fill="#e0b262"/><g fill="#fff" opacity=".85"><rect x="45" y="105" width="14" height="16"/><rect x="66" y="105" width="14" height="16"/><rect x="130" y="70" width="14" height="16"/><rect x="152" y="70" width="14" height="16"/></g></svg>
+      </div>
+      <div>
+        <span class="eyebrow">For shopkeepers</span>
+        <h2>Rent a space. Start trading.</h2>
+        <p>Every unit comes with shared maintenance, security and a location built around footfall.</p>
+        <ul class="points">
+          <li>Fit-out support for new shops</li>
+          <li>Flexible lease terms</li>
+          <li>On-site facility management</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap split">
+      <div class="reveal">
+        <h2>Enquire about leasing</h2>
+        <p>Tell us which complex you're interested in and we'll get back to you.</p>
+      </div>
+      <div class="enquiry reveal" data-form>
+        <div class="field"><label>Name</label><input placeholder="Your name"></div>
+        <div class="field"><label>Phone</label><input placeholder="+91 …"></div>
+        <div class="field"><label>Which complex?</label><select><option>Any</option><option>KMS Complex 1</option><option>KMS Complex 2</option><option>KMS Complex 3</option><option>KMS Complex 4</option></select></div>
+        <button class="btn block" data-submit>Enquire</button>
+      </div>
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Leasing themes</span>
+        <h2>Choose the kind of space you need.</h2>
+        <p>Every KMS complex can be leased in one of these formats, depending on your business.</p>
+      </div>
+      <div class="list">
+        <div class="item"><span class="tag" style="background:var(--accent-soft);color:var(--accent)">Retail</span><strong>Retail shop units</strong><span class="meta">Ground-floor frontage for shops and showrooms.</span></div>
+        <div class="item"><span class="tag" style="background:var(--accent-soft);color:var(--accent)">Office</span><strong>Office spaces</strong><span class="meta">Floors and cabins for studios, agencies and clinics.</span></div>
+        <div class="item"><span class="tag" style="background:var(--accent-soft);color:var(--accent)">Food</span><strong>Food &amp; beverage kiosks</strong><span class="meta">Compact units for cafés, juice bars and quick bites.</span></div>
+        <div class="item"><span class="tag" style="background:var(--accent-soft);color:var(--accent)">Pop-up</span><strong>Pop-up stalls</strong><span class="meta">Short-term stalls for launches, seasonal sales and events.</span></div>
+      </div>
+      <div style="margin-top:1.6rem;"><button class="btn" data-page="contact">Ask about a leasing theme</button></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= SPORTS ================= -->
+<div class="page" id="page-sports">
+  <div class="wrap crumb"><button data-page="home">Home</button> / Sports</div>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="tag" style="background:var(--blue-soft);color:var(--blue)">KMS Sports</span>
+      <h1>One dedicated sports region.</h1>
+      <p>Courts and open grounds for individuals, teams and clubs — open year-round for training, play and community events.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="wrap split">
+      <div class="panel-art" style="background:var(--blue-soft)">
+        <svg viewBox="0 0 300 240" fill="none"><circle cx="150" cy="120" r="88" stroke="#2f6fa8" stroke-width="10"/><path d="M62 120h176M150 32v176" stroke="#2f6fa8" stroke-width="8"/><path d="M92 68a130 130 0 0 1 116 0M92 172a130 130 0 0 0 116 0" stroke="#2f6fa8" stroke-width="7"/></svg>
+      </div>
+      <div>
+        <h2>What you can do here</h2>
+        <ul class="points">
+          <li>Court and ground bookings</li>
+          <li>Training and coaching sessions</li>
+          <li>Tournaments and community events</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="wrap split">
+      <div>
+        <h2>Book or enquire</h2>
+        <p>We'll confirm your slot or event details.</p>
+      </div>
+      <div class="enquiry reveal" data-form>
+        <div class="field"><label>Name</label><input placeholder="Your name"></div>
+        <div class="field"><label>Phone</label><input placeholder="+91 …"></div>
+        <div class="field"><label>I'm interested in</label><select><option>Booking a slot</option><option>Hosting an event</option><option>Coaching</option></select></div>
+        <button class="btn block" data-submit>Send enquiry</button>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Leasing for play</span>
+        <h2>Book the ground, play your game.</h2>
+        <p>Rent courts and grounds at KMS Sports by the hour, by the day, or for a full event.</p>
+      </div>
+      <div class="list">
+        <div class="item"><span class="tag" style="background:var(--blue-soft);color:var(--blue)">Hourly</span><strong>Court booking</strong><span class="meta">Reserve a court by the hour for friends, teams or practice.</span></div>
+        <div class="item"><span class="tag" style="background:var(--blue-soft);color:var(--blue)">Daily</span><strong>Ground rental</strong><span class="meta">Full ground hire for matches, leagues and group sessions.</span></div>
+        <div class="item"><span class="tag" style="background:var(--blue-soft);color:var(--blue)">Training</span><strong>Training slots</strong><span class="meta">Regular weekly slots for coaches, academies and fitness groups.</span></div>
+        <div class="item"><span class="tag" style="background:var(--blue-soft);color:var(--blue)">Events</span><strong>Tournament hire</strong><span class="meta">Whole-venue hire for tournaments, schools and community days.</span></div>
+      </div>
+      <div style="margin-top:1.6rem;"><button class="btn" data-page="contact">Book a slot</button></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= VEGETABLES ================= -->
+<div class="page" id="page-vegetables">
+  <div class="wrap crumb"><button data-page="home">Home</button> / Vegetables</div>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="tag" style="background:var(--amber-soft);color:var(--amber)">KMS Vegetables · New</span>
+      <h1>A fresh produce trade, launching soon.</h1>
+      <p>Our newest division is setting up sourcing and supply. Leave your details and we'll let you know first when stock is ready.</p>
+      <div class="notify">
+        <input placeholder="Your phone or email" aria-label="Phone or email">
+        <button class="btn" data-submit>Notify me</button>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="panel-art" style="background:var(--amber-soft);min-height:200px;">
+        <svg viewBox="0 0 300 200" fill="none"><path d="M150 30c-55 0-82 55-82 90 0 36 36 56 82 56s82-20 82-56c0-35-27-90-82-90z" fill="#b97a22" opacity=".85"/><path d="M150 30v140" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= REALTY ================= -->
+<div class="page" id="page-realty">
+  <div class="wrap crumb"><button data-page="home">Home</button> / Realty</div>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="tag" style="background:var(--plum-soft);color:var(--plum)">KMS Realty</span>
+      <h1>Buy and sell plots and flats.</h1>
+      <p>Commercial and residential property across Bangalore, for homeowners and investors.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="filter" id="realtyFilter" role="group" aria-label="Filter listings">
+        <button class="active" data-type="all">All</button>
+        <button data-type="Commercial">Commercial</button>
+        <button data-type="Residential">Residential</button>
+      </div>
+      <div class="list" id="realtyList">
+        <div class="item" data-type="Commercial"><span class="tag" style="background:var(--plum-soft);color:var(--plum)">Commercial plot</span><strong>City Center Plot</strong><span class="meta">Prime frontage for retail or office.</span></div>
+        <div class="item" data-type="Residential"><span class="tag" style="background:var(--plum-soft);color:var(--plum)">Residential flats</span><strong>Riverside Flats</strong><span class="meta">Ready-to-move 2 &amp; 3 BHK homes.</span></div>
+        <div class="item" data-type="Commercial"><span class="tag" style="background:var(--plum-soft);color:var(--plum)">Commercial plot</span><strong>Highway Frontage Plot</strong><span class="meta">High-visibility plot on the main highway.</span></div>
+        <div class="item" data-type="Residential"><span class="tag" style="background:var(--plum-soft);color:var(--plum)">Residential flats</span><strong>Garden View Flats</strong><span class="meta">Spacious flats by shared green spaces.</span></div>
+      </div>
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="wrap">
+      <div class="feature">
+        <div>
+          <span class="eyebrow">Featured project</span>
+          <h2>KMS Horizon Residency</h2>
+          <p>A gated mixed-use development on Outer Ring Road — 3 &amp; 4 BHK homes, plots and shop units in one address.</p>
+          <div class="amen"><span>Clubhouse</span><span>Pool</span><span>Gym</span><span>Gardens</span><span>24/7 security</span><span>Parking</span></div>
+        </div>
+        <div class="specs">
+          <div class="spec"><b>3 &amp; 4 BHK</b><span>Configuration</span></div>
+          <div class="spec"><b>12 acres</b><span>Development size</span></div>
+          <div class="spec"><b>420</b><span>Total units</span></div>
+          <div class="spec"><b>Mixed</b><span>Residential + commercial</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= CONTACT ================= -->
+<div class="page" id="page-contact">
+  <div class="wrap crumb"><button data-page="home">Home</button> / Contact</div>
+  <section class="page-hero">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Get in touch</span>
+        <h1>Let's talk.</h1>
+        <p>Whichever division you're interested in, send us a note and we'll follow up.</p>
+      </div>
+      <div class="enquiry" data-form>
+        <div class="field"><label>Name</label><input placeholder="Your name"></div>
+        <div class="field"><label>Phone / email</label><input placeholder="+91 … or email"></div>
+        <div class="field"><label>Division</label><select id="contactDivision"><option>KMS Complex</option><option>KMS Sports</option><option>KMS Vegetables</option><option>KMS Realty</option></select></div>
+        <div class="field"><label>Message</label><textarea id="contactMessage" placeholder="How can we help?"></textarea></div>
+        <button class="btn block" data-submit>Send enquiry</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="logo">KMS</span>
+    <span>© KMS — Bangalore</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
